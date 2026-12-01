@@ -105,3 +105,10 @@ Registre aqui as tarefas nao triviais em execucao neste repositorio ou workspace
 - Status/Resultado:
   - [x] `data/projects.json` (`id: 3`, PT-BR/EN/ES) e `index.html` (`asset-version`: `2026-12-01-4`) atualizados
   - [x] `npm.cmd run build`, auditorias e smoke test Playwright verdes
+
+## 2026-12-01 — Criar e versionar currículo ATS em inglês
+
+- Objetivo: Gerar `resume-jonathan-douglas.pdf` 100% fiel à versão em português (`curriculo-jonathan-douglas.pdf`) em padrão ATS e versionar no repositório.
+- Status/Resultado:
+  - [x] `resume-jonathan-douglas.pdf` gerado via Chrome headless (2 páginas A4, 100.591 bytes) e validado via leitura/OCR
+  - [x] Commit e push para `origin/main` concluídos
