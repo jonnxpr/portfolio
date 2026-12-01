@@ -98,3 +98,10 @@ Registre aqui as tarefas nao triviais em execucao neste repositorio ou workspace
   - [x] Card `id: 5` (`Banco Inter — Serviços Financeiros`) adicionado e card `id: 3` (`Nava | Tech for Business`) ajustado em `data/projects.json`
   - [x] Build (`npm.cmd run build`), auditorias e smoke test Playwright (5 cards, desktop/mobile, PT/EN/ES) verdes
   - [x] Commit (incluindo `curriculo-jonathan-douglas.pdf`), push e deploy GitHub Pages concluídos
+
+## 2026-12-01 — Ampliar descrição e badges da Nava no portfólio
+
+- Objetivo: Atualizar descrição e competências do card `Nava | Tech for Business` (`id: 3`) para refletir toda a experiência full stack, competências técnicas, perfil colaborativo e prontidão para novos clientes.
+- Status/Resultado:
+  - [x] `data/projects.json` (`id: 3`, PT-BR/EN/ES) e `index.html` (`asset-version`: `2026-12-01-4`) atualizados
+  - [x] `npm.cmd run build`, auditorias e smoke test Playwright verdes
