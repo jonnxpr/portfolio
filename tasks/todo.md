@@ -112,3 +112,16 @@ Registre aqui as tarefas nao triviais em execucao neste repositorio ou workspace
 - Status/Resultado:
   - [x] `resume-jonathan-douglas.pdf` gerado via Chrome headless (2 páginas A4, 100.591 bytes) e validado via leitura/OCR
   - [x] Commit e push para `origin/main` concluídos
+
+## 2026-12-01 — Atualizacao do card Preflight Prompt e blindagem multiplataforma de governanca
+
+- Objetivo: Atualizar a descricao trilingue (`pt-BR`, `en`, `es`) e tecnologias do projeto `Preflight Prompt` em `data/projects.json` e sincronizar o toolkit de governanca multiplataforma no `portfolio`.
+- Plano de execucao:
+  1. Atualizar `data/projects.json` (id: 4) com a nova arquitetura generica, multiplataforma e multi-agente do `preflight-prompt`.
+  2. Remover caminhos pessoais de estacao (`opencode.json`, instrucoes raiz e `governance-audit-loop`) e adicionar `.gitattributes`.
+  3. Sincronizar skills 3-vias (`sync-skills.py`), regenerar artefatos (`npm run build`) e validar com `python scripts/validate.py --mode full`.
+- Evidencias esperadas: `validate-full PASSED`, `audit-compliance.py` = `100`, `verify-precedence.py` = `0`, `npm run build` e `verify:metadata:artifact` verdes.
+- Status/Resultado:
+  - [x] `data/projects.json` atualizado em `pt-BR`, `en` e `es`
+  - [x] Governanca, skills 3-vias e `.gitattributes` sincronizados sem paths fixos
+  - [x] Build estatico, artefato Pages e `validate-full` validados com zero findings

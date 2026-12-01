@@ -1,9 +1,9 @@
 ---
 name: speckit-workflow
-description: Local Copilot CLI skill for safe-parity Speckit workflow in the Portfolio repository.
+description: Local Antigravity-compatible skill for safe-parity Speckit workflow in the Portfolio repository.
 ---
 
-# Skill - speckit-workflow (Portfolio - Copilot CLI)
+# Skill - speckit-workflow (Portfolio - Antigravity)
 
 ## When to use
 
@@ -22,7 +22,8 @@ description: Local Copilot CLI skill for safe-parity Speckit workflow in the Por
 
 - Keep all writes inside this repository.
 - Never let Speckit automation rewrite home-dir configs or unrelated governance files.
-- Use `gh` for GitHub issue creation when `taskstoissues` is available.
+- Generated context summaries belong in `.specify/context/` and should remain repo-local.
+- GitHub issue export for Speckit must use `gh`.
 
 ## Fluxo recomendado obrigatorio
 

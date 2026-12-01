@@ -40,9 +40,9 @@ description: Canonical technical memory for implementation, refactor, and review
 - `npm run build` for source asset changes.
 - Smoke test the affected sections on desktop and mobile.
 
-## Context7 documentation policy (mandatory)
+## Context7 documentation policy (prefer when available)
 
-- Use Context7 before implementation, refactor, and review decisions.
+- Prefer consulting Context7 MCP before implementation, refactor, and review decisions when available; fallback to official documentation with an explicit note when unavailable.
 
 ## Related task routing
 
@@ -54,7 +54,7 @@ description: Canonical technical memory for implementation, refactor, and review
 
 ## MCP credential discovery and connection consent (mandatory)
 
-- Before connecting to any MCP server, request user confirmation and list the credential source(s) to be used (redacted; never print secret values).
+- Pre-configured read-only documentation MCP servers (such as Context7) may be queried directly; for sensitive, database/DSN, mutating, or new MCP connections, request user confirmation and list the credential source(s) to be used (redacted; never print secret values).
 
 ## Mandatory multi-agent orchestration skill
 
