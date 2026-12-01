@@ -69,3 +69,16 @@ Registre aqui as tarefas nao triviais em execucao neste repositorio ou workspace
   - [x] Smoke test desktop (1280×800) + mobile (375×812) + PT/EN/ES aprovado em `http://localhost:8000/` (0 erros console/rede)
   - [x] Code review final + cross-validation concluídos e plano marcado `completed`
   - [x] SVG hero-tech-visual.svg verificado via Playwright DOM (naturalWidth=680, complete=true, sem overflow); toggler mobile corrigido com `filter: brightness(0) invert(1) sepia(1) saturate(5) hue-rotate(155deg)` + `npm run build:css` verde
+
+## 2026-12-01 — Adicionar SonarQube ao projeto Nava e padronizar badge/textos
+
+- Objetivo: Incluir SonarQube na descrição e badges do projeto Nava | Tech for Business (Banco Inter), padronizar referência/badge no PartnerBank, atualizar `skills.json`, `chrome.json` e `index.html`, validar build/UI e publicar via push no GitHub Pages.
+- Plano de execucao:
+  1. Atualizar `data/projects.json` (Nava e PartnerBank), `data/skills.json`, `data/chrome.json` e `index.html`.
+  2. Executar `npm.cmd run build` e smoke test local/Playwright.
+  3. Commit (Conventional Commits PT-BR), push para `origin/main` e confirmar conclusão da pipeline GitHub Pages.
+- Evidencias esperadas: `npm.cmd run build` verde (`verify:metadata`, `cleancss`, `terser`), renderização verificada e run de deploy concluído com `success`.
+- Status/Resultado:
+  - [x] Dados e metadados atualizados com SonarQube (`data/projects.json`, `data/skills.json`, `data/chrome.json`, `index.html`)
+  - [x] Build e validação de UI verdes (`npm.cmd run build`, Playwright desktop/mobile PT/EN/ES sem erros)
+  - [x] Commit, push e deploy GitHub Pages concluídos

@@ -49,9 +49,9 @@
       "es": "Cloud y DevOps"
     },
     "description": {
-      "pt-BR": "AWS (EC2, ECS, EKS, ECR, RDS, S3, SQS, Parameter Store), Docker, Kubernetes, CI/CD, Git, GitLab, GitHub, Jenkins, Gogs, New Relic, Grafana",
-      "en": "AWS (EC2, ECS, EKS, ECR, RDS, S3, SQS, Parameter Store), Docker, Kubernetes, CI/CD, Git, GitLab, GitHub, Jenkins, Gogs, New Relic, Grafana",
-      "es": "AWS (EC2, ECS, EKS, ECR, RDS, S3, SQS, Parameter Store), Docker, Kubernetes, CI/CD, Git, GitLab, GitHub, Jenkins, Gogs, New Relic, Grafana"
+      "pt-BR": "AWS (EC2, ECS, EKS, ECR, RDS, S3, SQS, Parameter Store), Docker, Kubernetes, CI/CD, Git, GitLab, GitHub, Jenkins, Gogs, SonarQube, New Relic, Grafana",
+      "en": "AWS (EC2, ECS, EKS, ECR, RDS, S3, SQS, Parameter Store), Docker, Kubernetes, CI/CD, Git, GitLab, GitHub, Jenkins, Gogs, SonarQube, New Relic, Grafana",
+      "es": "AWS (EC2, ECS, EKS, ECR, RDS, S3, SQS, Parameter Store), Docker, Kubernetes, CI/CD, Git, GitLab, GitHub, Jenkins, Gogs, SonarQube, New Relic, Grafana"
     },
     "icon": "<i class='fas fa-cloud'></i>"
   }
