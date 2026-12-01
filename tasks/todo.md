@@ -90,3 +90,11 @@ Registre aqui as tarefas nao triviais em execucao neste repositorio ou workspace
   - [x] Currículo PDF (`curriculo-jonathan-douglas.pdf`) atualizado e validado via OCR
   - [x] Card Nava (`data/projects.json`), `hero-tech-visual.svg` (`CURRENT: NAVA`) e `index.html` (`asset-version`) atualizados
   - [x] `npm.cmd run build`, auditorias de governança e smoke test Playwright verdes
+
+## 2026-12-01 — Separar projeto Banco Inter no portfólio e versionar currículo PDF
+
+- Objetivo: Criar card dedicado para a alocação terceirizada concluída no Banco Inter (`id: 5`, `Mai 2026 – Nov 2026`, `current: false`), manter card Nava (`id: 3`, `Mai 2026 – Atual`, `current: true`) separado e versionar `curriculo-jonathan-douglas.pdf` no repositório.
+- Status/Resultado:
+  - [x] Card `id: 5` (`Banco Inter — Serviços Financeiros`) adicionado e card `id: 3` (`Nava | Tech for Business`) ajustado em `data/projects.json`
+  - [x] Build (`npm.cmd run build`), auditorias e smoke test Playwright (5 cards, desktop/mobile, PT/EN/ES) verdes
+  - [x] Commit (incluindo `curriculo-jonathan-douglas.pdf`), push e deploy GitHub Pages concluídos

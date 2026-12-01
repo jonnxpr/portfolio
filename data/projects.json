@@ -17,9 +17,42 @@
       "es": "May 2026 – Actualidad"
     },
     "description": {
-      "pt-BR": "Atuo na Nava | Tech for Business como Desenvolvedor Fullstack Pleno na engenharia e evolução de aplicações corporativas de alta criticidade. Entre maio e novembro de 2026, atuei em alocação terceirizada no Banco Inter no desenvolvimento e manutenção de serviços financeiros críticos em Java com Spring Boot e Micronaut, construindo APIs REST e microsserviços com foco em escalabilidade, performance e confiabilidade. Implementei mensageria e integrações em nuvem com Apache Kafka e AWS (S3, RDS, SQS, ECS, EKS, EC2 e Parameter Store) em ambientes conteinerizados com Docker e Kubernetes, além de inspeção contínua de qualidade de código com SonarQube e observabilidade com New Relic e Grafana para identificar gargalos e propor melhorias técnicas. Aplico POO, Clean Code, princípios SOLID, versionamento com Git/GitLab, documentação técnica e atuação ágil (Scrum e Kanban) na evolução arquitetural das soluções.",
-      "en": "Working at Nava | Tech for Business as a Mid-level Full Stack Developer engineering and evolving mission-critical enterprise applications. From May to November 2026, I worked on an outsourced engagement at Banco Inter developing and maintaining critical financial services in Java with Spring Boot and Micronaut, building REST APIs and microservices focused on scalability, performance, and reliability. Implemented messaging and cloud integrations with Apache Kafka and AWS (S3, RDS, SQS, ECS, EKS, EC2, and Parameter Store) across containerized Docker and Kubernetes environments, alongside continuous code quality inspection with SonarQube and observability with New Relic and Grafana to identify bottlenecks and drive technical improvements. Apply OOP, Clean Code, SOLID principles, Git/GitLab versioning, technical documentation, and agile practices (Scrum and Kanban) to advance platform architecture.",
-      "es": "Trabajo en Nava | Tech for Business como Desarrollador Full Stack Semi-Senior en la ingeniería y evolución de aplicaciones corporativas de alta criticidad. Entre mayo y noviembre de 2026, actué en asignación tercerizada para Banco Inter en el desarrollo y mantenimiento de servicios financieros críticos en Java con Spring Boot y Micronaut, construyendo APIs REST y microservicios enfocados en escalabilidad, rendimiento y confiabilidad. Implementé mensajería e integraciones en la nube con Apache Kafka y AWS (S3, RDS, SQS, ECS, EKS, EC2 y Parameter Store) en entornos con Docker y Kubernetes, junto con inspección continua de calidad de código con SonarQube y observabilidad con New Relic y Grafana para detectar cuellos de botella y proponer mejoras técnicas. Aplico POO, Clean Code, principios SOLID, versionado con Git/GitLab, documentación técnica y metodologías ágiles (Scrum y Kanban) en la evolución arquitectónica de las soluciones."
+      "pt-BR": "Atuo como Desenvolvedor Fullstack Pleno na consultoria Nava | Tech for Business, atuando em projetos corporativos de grande porte no ecossistema Java (Spring Boot e Micronaut), APIs REST, microsserviços, Apache Kafka e integrações em nuvem AWS em ambientes Docker e Kubernetes. Aplico Clean Code, POO, princípios SOLID, inspeção contínua de qualidade com SonarQube, observabilidade (New Relic e Grafana) e colaboração em times ágeis (Scrum e Kanban). Inclui atuação terceirizada concluída no Banco Inter (Mai – Nov 2026).",
+      "en": "Working as a Mid-level Full Stack Developer at Nava | Tech for Business, delivering large-scale enterprise projects across the Java ecosystem (Spring Boot and Micronaut), REST APIs, microservices, Apache Kafka, and AWS cloud integrations on Docker and Kubernetes. Apply Clean Code, OOP, SOLID principles, continuous code inspection with SonarQube, observability (New Relic and Grafana), and agile collaboration (Scrum and Kanban). Includes a completed outsourced engagement at Banco Inter (May – Nov 2026).",
+      "es": "Trabajo como Desarrollador Full Stack Semi-Senior en la consultora Nava | Tech for Business, participando en proyectos corporativos de gran escala en el ecosistema Java (Spring Boot y Micronaut), APIs REST, microservicios, Apache Kafka e integraciones en la nube AWS sobre Docker y Kubernetes. Aplico Clean Code, POO, principios SOLID, inspección continua con SonarQube, observabilidad (New Relic y Grafana) y colaboración en equipos ágiles (Scrum y Kanban). Incluye asignación tercerizada concluida en Banco Inter (May – Nov 2026)."
+    },
+    "technologies": {
+      "pt-BR": ["Java", "Spring Boot", "Spring Framework", "Micronaut", "APIs REST", "Microsserviços", "Apache Kafka", "AWS", "AWS EC2", "AWS ECS", "AWS EKS", "AWS RDS", "AWS S3", "AWS SQS", "AWS Parameter Store", "Docker", "Kubernetes", "Git", "GitLab", "SonarQube", "New Relic", "Grafana"],
+      "en": ["Java", "Spring Boot", "Spring Framework", "Micronaut", "REST APIs", "Microservices", "Apache Kafka", "AWS", "AWS EC2", "AWS ECS", "AWS EKS", "AWS RDS", "AWS S3", "AWS SQS", "AWS Parameter Store", "Docker", "Kubernetes", "Git", "GitLab", "SonarQube", "New Relic", "Grafana"],
+      "es": ["Java", "Spring Boot", "Spring Framework", "Micronaut", "APIs REST", "Microservicios", "Apache Kafka", "AWS", "AWS EC2", "AWS ECS", "AWS EKS", "AWS RDS", "AWS S3", "AWS SQS", "AWS Parameter Store", "Docker", "Kubernetes", "Git", "GitLab", "SonarQube", "New Relic", "Grafana"]
+    },
+    "icon": "<i class='fas fa-building'></i>",
+    "current": true,
+    "links": {
+      "Nava": "https://nava.com.br/"
+    }
+  },
+  {
+    "id": 5,
+    "title": {
+      "pt-BR": "Banco Inter — Serviços Financeiros",
+      "en": "Banco Inter — Financial Services",
+      "es": "Banco Inter — Servicios Financieros"
+    },
+    "role": {
+      "pt-BR": "Desenvolvedor Fullstack Pleno · Terceirizado (Nava)",
+      "en": "Mid-level Full Stack Developer · Outsourced (Nava)",
+      "es": "Desarrollador Full Stack Semi-Senior · Tercerizado (Nava)"
+    },
+    "period": {
+      "pt-BR": "Mai 2026 – Nov 2026",
+      "en": "May 2026 – Nov 2026",
+      "es": "May 2026 – Nov 2026"
+    },
+    "description": {
+      "pt-BR": "Atuei como desenvolvedor terceirizado pela Nava no Banco Inter no desenvolvimento e manutenção de serviços financeiros críticos em Java com Spring Boot e Micronaut, construindo APIs REST e microsserviços com foco em escalabilidade, performance e confiabilidade. Implementei mensageria assíncrona e integrações em nuvem com Apache Kafka e AWS (S3, RDS, SQS, ECS, EKS, EC2 e Parameter Store) em ambientes conteinerizados com Docker e Kubernetes. Realizei inspeção contínua de qualidade de código com SonarQube e monitoramento de observabilidade com New Relic e Grafana para identificar gargalos e propor melhorias técnicas, aplicando POO, Clean Code, princípios SOLID, versionamento com Git/GitLab, documentação técnica e atuação em ambiente ágil (Scrum e Kanban).",
+      "en": "Worked as an outsourced developer via Nava at Banco Inter developing and maintaining mission-critical financial services in Java with Spring Boot and Micronaut, building REST APIs and microservices focused on scalability, performance, and reliability. Implemented asynchronous messaging and cloud integrations with Apache Kafka and AWS (S3, RDS, SQS, ECS, EKS, EC2, and Parameter Store) across containerized Docker and Kubernetes environments. Performed continuous code quality inspection with SonarQube and observability monitoring with New Relic and Grafana to identify bottlenecks and propose technical improvements, applying OOP, Clean Code, SOLID principles, Git/GitLab versioning, technical documentation, and agile workflows (Scrum and Kanban).",
+      "es": "Actué como desarrollador tercerizado a través de Nava en Banco Inter en el desarrollo y mantenimiento de servicios financieros críticos en Java con Spring Boot y Micronaut, construyendo APIs REST y microservicios enfocados en escalabilidad, rendimiento y confiabilidad. Implementé mensajería asíncrona e integraciones en la nube con Apache Kafka y AWS (S3, RDS, SQS, ECS, EKS, EC2 y Parameter Store) en entornos con Docker y Kubernetes. Realicé inspección continua de calidad de código con SonarQube y monitoreo de observabilidad con New Relic y Grafana para detectar cuellos de botella y proponer mejoras técnicas, aplicando POO, Clean Code, principios SOLID, versionado con Git/GitLab, documentación técnica y metodologías ágiles (Scrum y Kanban)."
     },
     "technologies": {
       "pt-BR": ["Java", "Spring Boot", "Spring Framework", "Micronaut", "APIs REST", "Microsserviços", "Apache Kafka", "AWS", "AWS EC2", "AWS ECS", "AWS EKS", "AWS RDS", "AWS S3", "AWS SQS", "AWS Parameter Store", "Docker", "Kubernetes", "Git", "GitLab", "SonarQube", "New Relic", "Grafana"],
@@ -27,10 +60,10 @@
       "es": ["Java", "Spring Boot", "Spring Framework", "Micronaut", "APIs REST", "Microservicios", "Apache Kafka", "AWS", "AWS EC2", "AWS ECS", "AWS EKS", "AWS RDS", "AWS S3", "AWS SQS", "AWS Parameter Store", "Docker", "Kubernetes", "Git", "GitLab", "SonarQube", "New Relic", "Grafana"]
     },
     "icon": "<i class='fas fa-landmark'></i>",
-    "current": true,
+    "current": false,
     "links": {
-      "Nava": "https://nava.com.br/",
-      "Banco Inter": "https://inter.co/"
+      "Banco Inter": "https://inter.co/",
+      "Nava": "https://nava.com.br/"
     }
   },
   {
