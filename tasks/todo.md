@@ -82,3 +82,11 @@ Registre aqui as tarefas nao triviais em execucao neste repositorio ou workspace
   - [x] Dados e metadados atualizados com SonarQube (`data/projects.json`, `data/skills.json`, `data/chrome.json`, `index.html`)
   - [x] Build e validação de UI verdes (`npm.cmd run build`, Playwright desktop/mobile PT/EN/ES sem erros)
   - [x] Commit, push e deploy GitHub Pages concluídos
+
+## 2026-12-01 — Ajustar Nava atual e encerramento Banco Inter (portfólio + SVG + CV)
+
+- Objetivo: Refletir encerramento da alocação terceirizada no Banco Inter (Mai–Nov 2026) mantendo vínculo atual apenas com a Nava | Tech for Business no currículo PDF, em `data/projects.json` e na ilustração `assets/illustrations/hero-tech-visual.svg`.
+- Status/Resultado:
+  - [x] Currículo PDF (`curriculo-jonathan-douglas.pdf`) atualizado e validado via OCR
+  - [x] Card Nava (`data/projects.json`), `hero-tech-visual.svg` (`CURRENT: NAVA`) e `index.html` (`asset-version`) atualizados
+  - [x] `npm.cmd run build`, auditorias de governança e smoke test Playwright verdes
